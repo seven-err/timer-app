@@ -1,0 +1,179 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+html, body {
+  height: 100%; /* Make body full height */
+}
+
+body {
+  background-color: #fdfdfd;
+  color: #333;
+  display: flex;
+  justify-content: center; /* vertical centering */
+  align-items: center;     /* horizontal centering */
+}
+
+/* Container - center everything */
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* center horizontally */
+}
+
+/* Main title */
+.main-title {
+  font-size: 28px;
+  margin-bottom: 30px;
+  font-weight: 600;
+  text-align: center;
+}
+
+/* Form box */
+.create-box {
+  background: white;
+  width: 400px;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  border: 1px solid #eee;
+  text-align: left;
+  margin-bottom: 40px;
+}
+
+/* Timers grid - center all timers */
+.timers {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center; /* center horizontally */
+}
+
+.create-box h3 {
+  margin-bottom: 20px;
+  font-size: 18px;
+}
+
+.create-box label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #666;
+}
+
+.create-box input, .create-box textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 16px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.create-box textarea {
+  height: 80px;
+  resize: none;
+}
+
+.form-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.save {
+  background: #2d7a4d;
+  color: white;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.clear {
+  background: white;
+  color: #333;
+  padding: 8px 16px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.divider {
+  border: 0;
+  border-top: 1px solid #eee;
+  margin-bottom: 40px;
+}
+
+/* Timer Grid and Cards */
+.timers {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.timer-card {
+  background: white;
+  width: 220px;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  border: 1px solid #eee;
+  text-align: center;
+}
+
+.timer-card h1 {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.controls button {
+  width: 36px;
+  height: 36px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+}
+
+.pause-btn { background: #d97706; color: white; }
+.stop-btn { background: #dc2626; color: white; }
+.delete-btn { background: white; border: 1px solid #ddd !important; color: #666; }
+
+.description-display {
+  background: #f9f9f9;
+  border: 1px dashed #ddd;
+  padding: 10px;
+  font-size: 13px;
+  color: #666;
+  min-height: 40px;
+  margin-bottom: 12px;
+}
+
+.status-text {
+  font-size: 11px;
+  color: #888;
+}
+
+.timer-card.finished {
+  border: 2px solid #16a34a;
+  background: #ecfdf5;
+}
