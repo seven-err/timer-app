@@ -154,7 +154,7 @@ export default function App() {
       <hr className="divider" />
 
       <div className="timers">
-        {timers.length === 0 && <p>No timers yet.</p>}
+        {timers.length === 0 && <p>No timer yet.</p>}
 
         {timers.map((t) => (
           <Timer
